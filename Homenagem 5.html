@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Ilha Colonizada</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(135deg, #49fcd4, #5a8dee, #be52f2, #fc68aa, #ffc857, #59f85e, #ff8b3d);
+      background-size: 400% 400%;
+      animation: gradientBG 20s ease infinite;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      color: #fff;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      min-height: 100vh;
+      overflow: hidden;
+      position: relative;
+    }
+
+    @keyframes gradientBG {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    .container {
+      max-width: 700px;
+      padding: 2rem;
+      background: rgba(0, 0, 0, 0.4);
+      border-radius: 20px;
+      box-shadow: 0 0 20px rgba(0,0,0,0.3);
+      z-index: 2;
+    }
+
+    .container p {
+      line-height: 1.6;
+      font-size: 1.2rem;
+    }
+
+    .tags {
+      margin-top: 2rem;
+      font-size: 1rem;
+      color: #eee;
+    }
+
+    .star {
+      position: absolute;
+      width: 8px;
+      height: 8px;
+      background: #fff;
+      border-radius: 50%;
+      animation: floatStars 6s linear infinite;
+      opacity: 0.8;
+    }
+
+    @keyframes floatStars {
+      0% {
+        transform: translateY(100vh) scale(1);
+        opacity: 0;
+      }
+      50% {
+        opacity: 1;
+      }
+      100% {
+        transform: translateY(-10vh) scale(0.5);
+        opacity: 0;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .container p {
+        font-size: 1rem;
+      }
+
+      .tags {
+        font-size: 0.9rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Estrelas -->
+  <div class="star" style="left: 5%; animation-delay: 0s;"></div>
+  <div class="star" style="left: 20%; animation-delay: 1.5s;"></div>
+  <div class="star" style="left: 45%; animation-delay: 3s;"></div>
+  <div class="star" style="left: 65%; animation-delay: 0.5s;"></div>
+  <div class="star" style="left: 85%; animation-delay: 2s;"></div>
+
+  <div class="container">
+    <p>
+      Quando tudo ainda era deserto, antes das pegadas, antes dos caminhos, antes mesmo dos nomes…<br><br>
+      <strong>Rato e Dudeco</strong> chegaram aqui.<br>
+      Colonizaram esta ilha com coragem e loucura, ergueram histórias onde só havia silêncio, e transformaram o nada em um ponto de encontro.<br><br>
+      Esta terra pertence a quem ousa começar do zero.
+    </p>
+    <div class="tags">
+      @eduf.dm &nbsp; | &nbsp; @eusoumrato
+    </div>
+  </div>
+
+</body>
+</html>
